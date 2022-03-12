@@ -1,4 +1,4 @@
-## Welcome to the OnlineAssTm3 wiki!
+## Welcome to the OnlineAssessment-Gr3 wiki!
 
 A group of students of the International Hellenic University  
 
