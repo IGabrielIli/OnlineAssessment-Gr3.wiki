@@ -6,8 +6,7 @@
 * [Oplopoios Paris](https://github.com/OFFTKP)
 
 ## **Roles**
-### Project Managers
-* Ilikidis Gavriil
+### Project Manager
 * Fotopoulou Nikoleta
 ### UX Designers
 * Ilikidis Gavriil
