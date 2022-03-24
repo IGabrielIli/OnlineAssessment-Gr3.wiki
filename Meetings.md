@@ -5,7 +5,7 @@
 # 21/03/2022
 *  [21/03/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8318501/21-3-22.docx)
 # 24/03/2022
-*  [24-3-22.docx](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8343902/24-3-22.docx)
+*  [24/03/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8343902/24-3-22.docx)
 
 
 ### Design Examples 
