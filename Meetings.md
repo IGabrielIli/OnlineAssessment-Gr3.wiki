@@ -10,7 +10,7 @@
 *  [31/03/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8411303/31-3-22.docx)
 # 04/04/2022
 *  [04/04/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8411310/4-4-22.docx)
-*  [Διορθώσεις design-λειτουργιών.docx](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8411316/design-.docx)
+*  [Διορθώσεις](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8411316/design-.docx)
 
 
 
