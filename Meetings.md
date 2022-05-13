@@ -17,6 +17,12 @@
 *  [28/04/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8599992/28-4-22.docx)
 # 30/04/2022
 *  [30/04/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8599993/30-4-22.docx)
+# 12/05/2022
+*  [12/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8691518/12-5-22.docx)
+# 13/05/2022
+*  [13/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8691521/13-5-22.docx)
+
+
 
 
 
