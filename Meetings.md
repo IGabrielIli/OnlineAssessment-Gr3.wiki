@@ -21,6 +21,14 @@
 *  [12/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8691518/12-5-22.docx)
 # 13/05/2022
 *  [13/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8691521/13-5-22.docx)
+# 15/05/2022
+*  [15/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8765839/15-5-22.docx)
+# 19/05/2022
+*  [19/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8765842/19-5-22.docx)
+# 23/05/2022
+*  [23/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8765847/23-5-22.docx)
+# 24/05/2022
+*  [24/05/2022](https://github.com/IGabrielIli/OnlineAssessment-Gr3/files/8765850/24-5-22.docx)
 
 
 
